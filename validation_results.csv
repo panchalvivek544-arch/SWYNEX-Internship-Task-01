@@ -1,0 +1,5 @@
+Test ID,Test description,Expected result,Observed result,Evidence
+V01,Count application records,4 records,4 records,SELECT COUNT(*) result
+V02,Check candidate/job/status mapping,Four mappings match input,Pass,Joined SELECT output
+V03,Check foreign-key integrity,No violations,Pass,PRAGMA foreign_key_check
+V04,Reject unsupported application status,Insert rejected by CHECK constraint,Pass,SQLite IntegrityError caught

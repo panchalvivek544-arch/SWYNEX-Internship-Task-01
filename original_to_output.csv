@@ -1,0 +1,5 @@
+CandidateID,Name,Email,JobRole,Status
+C001,Rahul,rahul@example.com,Python Developer,Applied
+C002,Amit,amit@example.com,Web Developer,Under Review
+C003,Neha,neha@example.com,.NET Developer,Shortlisted
+C004,Priya,priya@example.com,UI Designer,Rejected

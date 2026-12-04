@@ -1,0 +1,13 @@
+flowchart TD
+    A([Application Submitted]) --> B[Applied]
+    B --> C[Under Review]
+    C -->|Recruiter: Shortlist| D[Shortlisted]
+    C -->|Recruiter: Reject| R([Rejected])
+    D -->|Recruiter: Schedule interview| E[Interview Scheduled]
+    D -->|Recruiter: Reject| R
+    E -->|Recruiter: Select| S([Selected / Hired])
+    E -->|Recruiter: Reject| R
+    B -->|Candidate: Withdraw| W([Withdrawn])
+    C -->|Candidate: Withdraw| W
+    D -->|Candidate: Withdraw| W
+    E -->|Candidate: Withdraw| W
